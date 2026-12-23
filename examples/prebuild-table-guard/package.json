@@ -1,0 +1,12 @@
+{
+  "name": "prebuild-table-guard-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency runnable example of a prebuild static guard for complex B2B pricing tables in Vue SFCs.",
+  "scripts": {
+    "test": "node --test check-price-tables.test.mjs",
+    "check:good": "node check-price-tables.mjs ./fixtures/GoodPriceTable.vue",
+    "check:bad": "node check-price-tables.mjs ./fixtures/BadPriceTable.vue"
+  }
+}
